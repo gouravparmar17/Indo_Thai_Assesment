@@ -111,8 +111,3 @@ The analysis was implemented in Python using:
 - Google Drive
 
 The supplied assessment data was kept outside the public GitHub repository where redistribution was not permitted.
-
-
-AUTHOR
-------
-Aayush Joshi
